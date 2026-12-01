@@ -112,3 +112,33 @@ Il deploy è gestito da `.github/workflows/deploy.yml`: a ogni push su `main` (o
 - Le regole simulate si basano sui materiali della [cartella condivisa Blitz Mode](https://drive.google.com/drive/folders/13Fa5UFuRjoTlitsO4ygVTcCPuUwxH6xU) e sono documentate in `docs/regole_estrazione_mercante.txt`.
 - Le immagini in `assets/images/` provengono dalla stessa cartella Blitz Mode e sono incluse nel repository per uso dimostrativo e personale; verificarne la titolarità e le licenze prima di qualsiasi redistribuzione.
 - L'app è pensata per uso personale e didattico, senza finalità commerciali.
+
+---
+
+## 🤝 Contributing
+
+Contributi benvenuti.
+
+Per le indicazioni specifiche di sviluppo e distribuzione del repository, vedi [`AGENTS.md`](./AGENTS.md).
+
+1. Fork del repository.
+2. Crea un branch feature/fix (`git checkout -b feature/nome-feature`).
+3. Commit con messaggi chiari e piccoli step.
+4. Esegui i controlli locali descritti nella sezione **Sviluppo locale in WSL**.
+5. Apri una Pull Request descrivendo obiettivo, modifiche e impatti.
+
+## 📄 License
+
+Questo progetto è rilasciato sotto licenza MIT. Vedi [`LICENSE`](./LICENSE).
+
+## 👨‍💻 Author
+
+**Giuseppe Villa**  
+GitHub: [@villagiuseppe](https://github.com/villagiuseppe)
+
+## 🙏 Resources
+
+- [Slay the Spire: The Board Game](https://contentiongames.com/games/slay/)
+- [Blitz Mode shared folder](https://drive.google.com/drive/folders/13Fa5UFuRjoTlitsO4ygVTcCPuUwxH6xU)
+- [Merchant draw rules](./docs/regole_estrazione_mercante.txt)
+- [GitHub Pages documentation](https://docs.github.com/pages)
