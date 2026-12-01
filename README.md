@@ -65,6 +65,7 @@ Simulatore web statico per la fase d'acquisto dal Mercante in **Slay the Spire: 
 ├── config.html                 # Pagina di configurazione
 ├── styles.css                  # Stili e layout responsive
 ├── AGENTS.md                   # Linee guida per gli agenti di codice
+├── LICENSE                     # Licenza MIT del codice
 └── README.md                   # Questa documentazione
 ```
 
@@ -107,7 +108,7 @@ Il deploy è gestito da `.github/workflows/deploy.yml`: a ogni push su `main` (o
 
 ## Crediti e note
 
-- Progetto **fan-made** non affiliato a Contention Games. Riferimento: [Slay the Spire: the Board Game](https://contentiongames.com/games/slay/).
+- Questo progetto è una **fan app indipendente e non ufficiale**: non è affiliato, approvato o sostenuto da Contention Games o Mega Crit. Riferimento: [Slay the Spire: the Board Game](https://contentiongames.com/games/slay/).
 - Le regole simulate si basano sui materiali della [cartella condivisa Blitz Mode](https://drive.google.com/drive/folders/13Fa5UFuRjoTlitsO4ygVTcCPuUwxH6xU) e sono documentate in `docs/regole_estrazione_mercante.txt`.
 - Le immagini in `assets/images/` provengono dalla stessa cartella Blitz Mode e sono incluse nel repository per uso dimostrativo e personale; verificarne la titolarità e le licenze prima di qualsiasi redistribuzione.
 - L'app è pensata per uso personale e didattico, senza finalità commerciali.

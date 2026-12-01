@@ -1,7 +1,7 @@
 {
   "name": "Blitz's Shop Simulator",
   "short_name": "Blitz's Shop",
-  "description": "Companion app for drawing Merchant wares in Slay the Spire: The Board Game.",
+  "description": "Unofficial fan-made companion app for drawing Merchant wares in Slay the Spire: The Board Game. Not affiliated with or endorsed by Contention Games or Mega Crit.",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

@@ -30,7 +30,10 @@ export function renderSiteFooter() {
       'Blitz Mode',
     ),
   );
-  attributions.append(gameAttribution, rulesAttribution);
+  const disclaimer = document.createElement('p');
+  disclaimer.textContent =
+    'Unofficial fan-made app. Not affiliated with or endorsed by Contention Games or Mega Crit.';
+  attributions.append(gameAttribution, rulesAttribution, disclaimer);
 
   const version = document.createElement('span');
   version.id = 'app-version';
